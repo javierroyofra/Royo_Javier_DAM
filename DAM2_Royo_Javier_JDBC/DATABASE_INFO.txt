@@ -1,0 +1,4 @@
+endpoint: royojavier-dam.cu3hr8am47yj.us-east-1.rds.amazonaws.com
+nombre bbdd: RoyoJavier-dam
+user: postgres
+contraseña: A123456b
